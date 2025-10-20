@@ -1,0 +1,21 @@
+# Tekil Temel Hesap Programı - Gereksinimler
+# TS 500 uyumlu temel hesap yazılımı
+
+# PDF rapor oluşturma için
+reportlab>=3.6.0
+
+# DXF çizim dosyası oluşturma için
+ezdxf>=0.17.0
+
+# Grafik ve görselleştirme için
+matplotlib>=3.5.0
+
+# GUI için (Python ile birlikte gelir)
+# tkinter - built-in
+
+# Temel Python kütüphaneleri (built-in)
+# math
+# json  
+# datetime
+# os
+# sys
